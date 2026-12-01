@@ -4,6 +4,8 @@
     { "prompt": "arad@arch:~$", "text": "whoami" },
     { "text": "Arad Pilevar Javid — Computer Engineering student", "accent": true },
     { "prompt": "arad@arch:~$", "text": "cat interests.txt" },
-    { "text": "Machine Learning / Data Science, open-source tools, Rust, Linux" }
+    { "text": "Machine Learning / Data Science, open-source tools, Rust, Linux" },
+    { "prompt": "arad@arch:~$", "text": "uptime" },
+    { "text": "up 19 years — still compiling, still curious" }
   ]
 }
