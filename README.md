@@ -19,7 +19,8 @@
 
 <!-- Single contact block -->
 <a href="https://www.linkedin.com/in/arad-pilevar-javid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
-<a href="https://instagram.com/arad__pj"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>&nbsp;
+<!-- <a href="https://instagram.com/arad__pj"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>&nbsp; -->
+<a href="https://www.kaggle.com/aradpilevarjavid"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>&nbsp;
 <a href="https://aradpilevarjavid.github.io/portfolio/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>&nbsp;
 <a href="https://gitranks.com/profile/AradPilevarJavid"><img src="https://img.shields.io/badge/GitRanks-AradPilevarJavid-58A6FF?style=for-the-badge" alt="GitRanks"></a>
 
