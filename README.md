@@ -94,7 +94,7 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 <table border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="SVGs/stats.svg" width="100%" alt="Arad's GitHub stats">
+      <img src="SVGs/stats-custom.svg" width="100%" alt="Arad's GitHub statistics">
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="SVGs/top-langs.svg" width="100%" alt="Arad's most used languages">

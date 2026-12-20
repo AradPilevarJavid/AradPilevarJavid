@@ -1,0 +1,20 @@
+<svg width="576" height="210" viewBox="0 0 576 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arad's GitHub statistics">
+  <rect x="0.5" y="0.5" width="575" height="209" rx="5" fill="#151515" stroke="#58A6FF"/>
+  <text x="28" y="48" fill="#58A6FF" font-family="monospace" font-size="18" font-weight="700">GitHub Statistics · 2026</text>
+  <g font-family="monospace" fill="#FFFFFF">
+    <text x="28" y="92" font-size="13" fill="#9DA7B3">CONTRIBUTIONS (LAST 12 MONTHS)</text>
+    <text x="28" y="122" font-size="28" font-weight="700">1,241</text>
+    <text x="220" y="92" font-size="13" fill="#9DA7B3">PUBLIC REPOSITORIES</text>
+    <text x="220" y="122" font-size="28" font-weight="700">33</text>
+    <text x="412" y="92" font-size="13" fill="#9DA7B3">STARS EARNED</text>
+    <text x="412" y="122" font-size="28" font-weight="700">60</text>
+  </g>
+  <g font-family="monospace" fill="#FFFFFF">
+    <text x="28" y="166" font-size="13" fill="#9DA7B3">COMMITS</text>
+    <text x="28" y="192" font-size="20" font-weight="700">716</text>
+    <text x="220" y="166" font-size="13" fill="#9DA7B3">ISSUES</text>
+    <text x="220" y="192" font-size="20" font-weight="700">0</text>
+    <text x="412" y="166" font-size="13" fill="#9DA7B3">PULL REQUESTS</text>
+    <text x="412" y="192" font-size="20" font-weight="700">23</text>
+  </g>
+</svg>

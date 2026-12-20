@@ -4,7 +4,9 @@ Much of this README is built automatically:
 
 - `assets/banner.json` → `scripts/generate_banner.py` → terminal banner
 - `assets/skills.json` + `assets/langmix.json` → `scripts/generate_radar.py` → radar charts
-- `.github/workflows/stats.yml` and `streak.yml` refresh the stats SVGs every 12 hours
+- `.github/workflows/stats.yml` refreshes the top-languages card every 12 hours
+- `.github/workflows/streak.yml` refreshes the streak card every 12 hours
+- `SVGs/stats-custom.svg` is a custom statistics snapshot, last refreshed December 20, 2026
 
 To regenerate locally:
 
