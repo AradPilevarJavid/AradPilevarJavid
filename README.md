@@ -56,8 +56,8 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[ccp_tree](https://github.com/AradPilevarJavid/ccp_tree)** | Snapshot, blueprint, and scaffold a project — capture its structure and files to Markdown/`.tree`, then regenerate it anywhere. | `Rust` |
-| **[rmcm](https://github.com/AradPilevarJavid/rmcm)** | Remove comments from Python files. | `Python` |
-| **[ash](https://github.com/AradPilevarJavid/ash)** | A blazingly fast, modern shell written in Rust. | `Rust` |
+| **[VaultPass](https://github.com/AradPilevarJavid/VaultPass)** | A secure, cross-platform offline password manager with encrypted local storage. | `Python` |
+| **[snapp-food](https://github.com/AradPilevarJavid/snapp-food)** | An online food ordering platform with a Next.js frontend and FastAPI backend. | `Next.js + FastAPI` |
 | **[snake-game](https://github.com/AradPilevarJavid/snake-game)** | A classic Snake game built with Python and Pygame. | `Python` |
 
 ## Signals
