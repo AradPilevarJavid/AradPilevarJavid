@@ -51,6 +51,15 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 
 </div>
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-stack-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-stack-1&amp;mode=dark" width="100%" alt="Arad Pilevar Javid technology stack" />
+</picture>
+
+</div>
+
 ## Featured Projects
 
 | Project | What it is | Stack |
@@ -59,6 +68,15 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 | **[VaultPass](https://github.com/AradPilevarJavid/VaultPass)** | A secure, cross-platform offline password manager with encrypted local storage. | `Python` |
 | **[snapp-food](https://github.com/AradPilevarJavid/snapp-food)** | An online food ordering platform with a Next.js frontend and FastAPI backend. | `Next.js + FastAPI` |
 | **[snake-game](https://github.com/AradPilevarJavid/snake-game)** | A classic Snake game built with Python and Pygame. | `Python` |
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;repos=aradpilevarjavid%2Fccp_tree%2Caradpilevarjavid%2FVaultPass%2Caradpilevarjavid%2Fsnapp-food%2Caradpilevarjavid%2Fsnake-game&amp;v=recruiter-projects-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;repos=aradpilevarjavid%2Fccp_tree%2Caradpilevarjavid%2FVaultPass%2Caradpilevarjavid%2Fsnapp-food%2Caradpilevarjavid%2Fsnake-game&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Arad Pilevar Javid selected projects" />
+</picture>
+
+</div>
 
 ## Signals
 
@@ -91,6 +109,13 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-stats-1&amp;mode=dark" width="100%" alt="Arad Pilevar Javid GitHub proof metrics" />
+</picture>
+
+<br>
+
 <table border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td width="50%" align="center" valign="middle">
@@ -107,6 +132,15 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 <a href="https://git.io/streak-stats">
   <img src="SVGs/streak.svg" width="65%" alt="Arad's GitHub streak">
 </a>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="Arad Pilevar Javid contribution activity" />
+</picture>
 
 </div>
 
