@@ -49,9 +49,7 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,rust,git,github,linux,arch,docker,kubernetes,nextjs,react,tailwind,pandas&perline=8" alt="tech stack icons">
 
-</div>
-
-<div align="center">
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-stack-1&amp;mode=light" />
@@ -61,13 +59,6 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 </div>
 
 ## Featured Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[ccp_tree](https://github.com/AradPilevarJavid/ccp_tree)** | Snapshot, blueprint, and scaffold a project — capture its structure and files to Markdown/`.tree`, then regenerate it anywhere. | `Rust` |
-| **[VaultPass](https://github.com/AradPilevarJavid/VaultPass)** | A secure, cross-platform offline password manager with encrypted local storage. | `Python` |
-| **[snapp-food](https://github.com/AradPilevarJavid/snapp-food)** | An online food ordering platform with a Next.js frontend and FastAPI backend. | `Next.js + FastAPI` |
-| **[snake-game](https://github.com/AradPilevarJavid/snake-game)** | A classic Snake game built with Python and Pygame. | `Python` |
 
 <div align="center">
 
@@ -115,27 +106,6 @@ I genuinely appreciate constructive criticism and love to learn from my mistakes
 </picture>
 
 <br>
-
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="SVGs/stats-custom.svg" width="100%" alt="Arad's GitHub statistics">
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="SVGs/top-langs.svg" width="100%" alt="Arad's most used languages">
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<a href="https://git.io/streak-stats">
-  <img src="SVGs/streak.svg" width="65%" alt="Arad's GitHub streak">
-</a>
-
-</div>
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aradpilevarjavid&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F250515923%3Fu%3Dce148dbaeb560b041997151115aeea05dbb95770%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
